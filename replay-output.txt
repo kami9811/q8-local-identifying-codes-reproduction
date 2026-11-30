@@ -1,0 +1,471 @@
+REPLAY prior/q8_audit.py
+all small isolate sets and all zero syndromes through weight 12 verified
+K=1 profiles 64 nodes 105
+k 1 verified orbits 1 label count 64
+profile 0 full orientations 2
+cover count 17 26880
+K=2 profiles 2304 nodes 3973
+k 2 verified orbits 4 label count 2304
+profile 0 full orientations 1
+profile 1 full orientations 4
+profile 2 full orientations 4
+profile 3 full orientations 0
+cover count 18 1491840
+K=3 profiles 60608 nodes 106165
+k 3 verified orbits 10 label count 60608
+profile 0 full orientations 2
+profile 1 full orientations 2
+profile 2 full orientations 8
+profile 3 full orientations 0
+profile 4 full orientations 0
+profile 5 full orientations 2
+profile 6 full orientations 8
+profile 7 full orientations 8
+profile 8 full orientations 0
+profile 9 full orientations 10
+cover count 19 55104000
+K=4 profiles 1297872 nodes 2313153
+k 4 verified orbits 49 label count 1297872
+profile 0 full orientations 1
+profile 1 full orientations 4
+profile 2 full orientations 21
+profile 3 full orientations 4
+profile 4 full orientations 18
+profile 5 full orientations 0
+profile 6 full orientations 0
+profile 7 full orientations 4
+profile 8 full orientations 4
+profile 9 full orientations 4
+profile 10 full orientations 4
+profile 11 full orientations 0
+profile 12 full orientations 0
+profile 13 full orientations 16
+profile 14 full orientations 16
+profile 15 full orientations 0
+profile 16 full orientations 16
+profile 17 full orientations 0
+profile 18 full orientations 0
+profile 19 full orientations 0
+profile 20 full orientations 16
+profile 21 full orientations 1
+profile 22 full orientations 4
+profile 23 full orientations 53
+profile 24 full orientations 0
+profile 25 full orientations 0
+profile 26 full orientations 24
+profile 27 full orientations 16
+profile 28 full orientations 0
+profile 29 full orientations 16
+profile 30 full orientations 24
+profile 31 full orientations 20
+profile 32 full orientations 0
+profile 33 full orientations 0
+profile 34 full orientations 54
+profile 35 full orientations 0
+profile 36 full orientations 12
+profile 37 full orientations 18
+profile 38 full orientations 24
+profile 39 full orientations 20
+profile 40 full orientations 0
+profile 41 full orientations 8
+profile 42 full orientations 16
+profile 43 full orientations 20
+profile 44 full orientations 64
+profile 45 full orientations 176
+profile 46 full orientations 480
+profile 47 full orientations 32
+profile 48 full orientations 0
+cover count 20 1548022560
+root types 8
+K=5 profiles 208392 nodes 377024
+k 5 verified orbits 175 label count 22868288
+profile 0 full orientations 0
+profile 1 full orientations 0
+profile 2 full orientations 0
+profile 3 full orientations 42
+profile 4 full orientations 12
+profile 5 full orientations 8
+profile 6 full orientations 42
+profile 7 full orientations 2
+profile 8 full orientations 42
+profile 9 full orientations 2
+profile 10 full orientations 0
+profile 11 full orientations 44
+profile 12 full orientations 34
+profile 13 full orientations 0
+profile 14 full orientations 0
+profile 15 full orientations 0
+profile 16 full orientations 36
+profile 17 full orientations 0
+profile 18 full orientations 0
+profile 19 full orientations 36
+profile 20 full orientations 0
+profile 21 full orientations 0
+profile 22 full orientations 10
+profile 23 full orientations 8
+profile 24 full orientations 0
+profile 25 full orientations 0
+profile 26 full orientations 8
+profile 27 full orientations 8
+profile 28 full orientations 0
+profile 29 full orientations 0
+profile 30 full orientations 8
+profile 31 full orientations 8
+profile 32 full orientations 4
+profile 33 full orientations 10
+profile 34 full orientations 42
+profile 35 full orientations 34
+profile 36 full orientations 8
+profile 37 full orientations 2
+profile 38 full orientations 8
+profile 39 full orientations 0
+profile 40 full orientations 0
+profile 41 full orientations 32
+profile 42 full orientations 0
+profile 43 full orientations 0
+profile 44 full orientations 40
+profile 45 full orientations 0
+profile 46 full orientations 0
+profile 47 full orientations 0
+profile 48 full orientations 100
+profile 49 full orientations 8
+profile 50 full orientations 0
+profile 51 full orientations 0
+profile 52 full orientations 56
+profile 53 full orientations 46
+profile 54 full orientations 0
+profile 55 full orientations 0
+profile 56 full orientations 0
+profile 57 full orientations 16
+profile 58 full orientations 44
+profile 59 full orientations 10
+profile 60 full orientations 46
+profile 61 full orientations 40
+profile 62 full orientations 10
+profile 63 full orientations 8
+profile 64 full orientations 100
+profile 65 full orientations 84
+profile 66 full orientations 0
+profile 67 full orientations 34
+profile 68 full orientations 32
+profile 69 full orientations 0
+profile 70 full orientations 32
+profile 71 full orientations 32
+profile 72 full orientations 0
+profile 73 full orientations 48
+profile 74 full orientations 0
+profile 75 full orientations 0
+profile 76 full orientations 0
+profile 77 full orientations 10
+profile 78 full orientations 20
+profile 79 full orientations 0
+profile 80 full orientations 0
+profile 81 full orientations 0
+profile 82 full orientations 0
+profile 83 full orientations 8
+profile 84 full orientations 0
+profile 85 full orientations 0
+profile 86 full orientations 84
+profile 87 full orientations 2
+profile 88 full orientations 98
+profile 89 full orientations 4
+profile 90 full orientations 90
+profile 91 full orientations 0
+profile 92 full orientations 40
+profile 93 full orientations 0
+profile 94 full orientations 52
+profile 95 full orientations 40
+profile 96 full orientations 0
+profile 97 full orientations 40
+profile 98 full orientations 0
+profile 99 full orientations 90
+profile 100 full orientations 42
+profile 101 full orientations 26
+profile 102 full orientations 0
+profile 103 full orientations 0
+profile 104 full orientations 12
+profile 105 full orientations 18
+profile 106 full orientations 16
+profile 107 full orientations 0
+profile 108 full orientations 32
+profile 109 full orientations 0
+profile 110 full orientations 0
+profile 111 full orientations 16
+profile 112 full orientations 28
+profile 113 full orientations 14
+profile 114 full orientations 52
+profile 115 full orientations 32
+profile 116 full orientations 0
+profile 117 full orientations 60
+profile 118 full orientations 120
+profile 119 full orientations 20
+profile 120 full orientations 0
+profile 121 full orientations 32
+profile 122 full orientations 40
+profile 123 full orientations 0
+profile 124 full orientations 0
+profile 125 full orientations 104
+profile 126 full orientations 0
+profile 127 full orientations 50
+profile 128 full orientations 0
+profile 129 full orientations 70
+profile 130 full orientations 40
+profile 131 full orientations 0
+profile 132 full orientations 0
+profile 133 full orientations 54
+profile 134 full orientations 28
+profile 135 full orientations 84
+profile 136 full orientations 0
+profile 137 full orientations 18
+profile 138 full orientations 106
+profile 139 full orientations 58
+profile 140 full orientations 0
+profile 141 full orientations 68
+profile 142 full orientations 0
+profile 143 full orientations 0
+profile 144 full orientations 156
+profile 145 full orientations 64
+profile 146 full orientations 112
+profile 147 full orientations 0
+profile 148 full orientations 28
+profile 149 full orientations 0
+profile 150 full orientations 32
+profile 151 full orientations 26
+profile 152 full orientations 0
+profile 153 full orientations 0
+profile 154 full orientations 48
+profile 155 full orientations 56
+profile 156 full orientations 32
+profile 157 full orientations 58
+profile 158 full orientations 60
+profile 159 full orientations 114
+profile 160 full orientations 960
+profile 161 full orientations 880
+profile 162 full orientations 346
+profile 163 full orientations 280
+profile 164 full orientations 200
+profile 165 full orientations 120
+profile 166 full orientations 0
+profile 167 full orientations 0
+profile 168 full orientations 94
+profile 169 full orientations 60
+profile 170 full orientations 0
+profile 171 full orientations 88
+profile 172 full orientations 40
+profile 173 full orientations 0
+profile 174 full orientations 448
+cover count 21 35977038720
+8807 genuine inequivalent covering representatives, complete mass at every size
+faces with <=9 holes 472596 unexcluded 1271
+all 770 small halves and 21 relative pairs checked; the 40-word positive control passed
+exact M^L(8)=40; audit seconds 81.34
+REPLAY prior/run_q8_total_supplement.py
+Duong-Q8-40.json PASS every closed ball and all 1,024 edges; open degrees of sensors {0: 16, 1: 16, 2: 8}
+Q8-total-40-pair.json PASS every closed ball and all 1,024 edges; open degrees of sensors {1: 24, 2: 16}
+PASS all parity donors are genuine covers and none in the three exceptional lists contains a perfect half.
+complete 40 1097
+PASS pairs 16 distinct contributing odd templates 1 signed-cube equivalence classes 1 labelled double-count 645120
+stabilizer 16 components [(3, 2, 8), (4, 3, 4)] orbit 645120
+PASS total 40-sensor subclass, conditional solely on the companion full parity-cover census.
+REPLAY prior/q8-extra-replay.py
+normalized maxima 16 stabilizer orbits [16] labelled count 26880
+published Duong witness located in the enumerated list 7
+types Counter({16: 8, 8: 1, 12: 1}) observed Counter({16: 538, 12: 14, 8: 1}) total labelled on parity {8: 128, 12: 1792, 16: 52424}
+types Counter({11: 1}) observed Counter({11: 168}) total labelled on parity {11: 21504}
+types Counter({12: 3}) observed Counter({12: 1134}) total labelled on parity {12: 48832}
+11 0 15 0 root-unsat 0.0
+11 0 16 0 root-unsat 0.0
+11 0 17 0 root-unsat 0.0
+12 0 15 4405 9c380184ae04684477aadf900c306078f7a0dc333e9490f116e9c80f79faf85e 0.1
+12 0 16 7029 356893bb5ad624a64680111aed1120eebc96368c94ced5ca185df7218d969dc7 0.3
+12 0 17 11692 eaf8ba35a0dc5ad25b77255cd4da39215f60b541843c3bd68201ac431070a93c 0.5
+12 1 15 6683 92683006ce9419e68b98cc1e7d5fff9bc74903c05a6598ee7d7b68ff6b0bfbec 0.3
+12 1 16 11123 26a3f128fa2c1872cd328b222b3d809e147ca65b77cd03b317a7f38a417d55e8 0.5
+12 1 17 34107 c72e75cbfa4d8ba33fc06589780b7d106cfa0501a1a0733bc81a4099995b6d24 2.4
+12 2 15 0 root-unsat 0.0
+12 2 16 0 root-unsat 0.0
+12 2 17 0 root-unsat 0.0
+extremal classification and 11..15 isolate obstruction replayed
+REPLAY replay_one.py
+source 8807 faces 10836 rooted 41737 passed 5258
+Counter({(21, 1, 0): 4401, (20, 0, 1): 790, (20, 1, 0): 56, (19, 0, 1): 11})
+one-hole size 19 checked 40320 permutations against 4401 rooted full covers, compatible 0
+one-hole size 20 checked 3709440 permutations against 51 rooted full covers, compatible 0
+PASS one isolated word excluded
+REPLAY replay_new.py
+tiny-core test 24 relevant faces tested
+source 8807 faces 212357 rooted 910323 passed 3809
+19 0 2 1 347
+19 0 3 1 59
+19 0 4 1 161
+19 0 6 1 60
+20 0 2 1 1388
+20 0 3 1 307
+20 0 4 1 505
+20 0 5 1 101
+20 1 2 1 351
+20 1 4 1 231
+21 2 0 1 299
+parents 8807 faces 212357 tested 910323 survivors 3809
+rooted even 82 odd 264 relative tests 62346240 hits 0
+parents 881252 faces 29125335 tested 10970236 survivors 0
+packings 1 classes 1 labelled 128
+packings 2 classes 3 labelled 6336
+packings 3 classes 4 labelled 156800
+packings 4 classes 14 labelled 2104480
+packings 5 classes 21 labelled 15644160
+packings 6 classes 53 labelled 63672000
+packings 7 classes 69 labelled 136970880
+packings 8 classes 95 labelled 147748560
+packings 9 classes 54 labelled 76396800
+packings 10 classes 33 labelled 21087360
+packings 11 classes 13 labelled 4273920
+packings 12 classes 9 labelled 840000
+packings 13 classes 3 labelled 161280
+packings 14 classes 2 labelled 28800
+packings 15 classes 1 labelled 3840
+packings 16 classes 1 labelled 240
+counted extensions 33 evaluated 33 survived 0
+holes 0 count 1
+holes 1 count 0
+holes 2 count 0
+holes 3 count 0
+holes 4 count 0
+holes 5 count 0
+holes 6 count 32
+holes 7 count 0
+packings 1 classes 1 labelled 128
+packings 2 classes 3 labelled 6336
+packings 3 classes 4 labelled 156800
+packings 4 classes 14 labelled 2104480
+packings 5 classes 21 labelled 15644160
+packings 6 classes 53 labelled 63672000
+packings 7 classes 69 labelled 136970880
+packings 8 classes 95 labelled 147748560
+packings 9 classes 54 labelled 76396800
+packings 10 classes 33 labelled 21087360
+packings 11 classes 13 labelled 4273920
+packings 12 classes 9 labelled 840000
+packings 13 classes 3 labelled 161280
+packings 14 classes 2 labelled 28800
+packings 15 classes 1 labelled 3840
+packings 16 classes 1 labelled 240
+counted extensions 4148 evaluated 4148 survived 0
+holes 0 count 113
+holes 1 count 0
+holes 2 count 0
+holes 3 count 0
+holes 4 count 275
+holes 5 count 216
+holes 6 count 2978
+holes 7 count 566
+PASS all isolate counts 2 through 7 excluded
+REPLAY replay_high.py
+isolate sets 1 1 labelled 128
+isolate sets 2 4 labelled 8128
+isolate sets 3 10 labelled 341376
+isolate sets 4 65 labelled 10668000
+isolate sets 5 357 labelled 264566400
+isolate sets 6 3276 labelled 5423611200
+isolate sets 7 33192 labelled 94525795200
+mixed 8 1 7 remaining invariant pairs []
+mixed 8 2 6 remaining invariant pairs []
+mixed 8 3 5 remaining invariant pairs []
+mixed 8 4 4 remaining invariant pairs []
+mixed 9 1 8 remaining invariant pairs []
+mixed 9 2 7 remaining invariant pairs []
+mixed 9 3 6 remaining invariant pairs []
+mixed 9 4 5 remaining invariant pairs []
+mixed 10 1 9 remaining invariant pairs [((0, 1, 1), (26, 5, 5))]
+mixed 10 2 8 remaining invariant pairs []
+mixed 10 3 7 remaining invariant pairs []
+mixed 10 4 6 remaining invariant pairs []
+mixed 10 5 5 remaining invariant pairs []
+parents 8807 faces 771214 tested 1874248 survivors 0
+parents 881252 faces 105933086 tested 66404572 survivors 0
+packings 1 classes 1 labelled 128
+packings 2 classes 3 labelled 6336
+packings 3 classes 4 labelled 156800
+packings 4 classes 14 labelled 2104480
+packings 5 classes 21 labelled 15644160
+packings 6 classes 53 labelled 63672000
+packings 7 classes 69 labelled 136970880
+packings 8 classes 95 labelled 147748560
+packings 9 classes 54 labelled 76396800
+packings 10 classes 33 labelled 21087360
+packings 11 classes 13 labelled 4273920
+packings 12 classes 9 labelled 840000
+packings 13 classes 3 labelled 161280
+packings 14 classes 2 labelled 28800
+packings 15 classes 1 labelled 3840
+counted extensions 1 evaluated 1 survived 0
+holes 0 count 0
+holes 1 count 0
+holes 2 count 0
+holes 3 count 0
+holes 4 count 0
+holes 5 count 0
+holes 6 count 0
+holes 7 count 0
+holes 8 count 1
+holes 9 count 0
+holes 10 count 0
+packings 1 classes 1 labelled 128
+packings 2 classes 3 labelled 6336
+packings 3 classes 4 labelled 156800
+packings 4 classes 14 labelled 2104480
+packings 5 classes 21 labelled 15644160
+packings 6 classes 53 labelled 63672000
+packings 7 classes 69 labelled 136970880
+packings 8 classes 95 labelled 147748560
+packings 9 classes 54 labelled 76396800
+packings 10 classes 33 labelled 21087360
+packings 11 classes 13 labelled 4273920
+packings 12 classes 9 labelled 840000
+packings 13 classes 3 labelled 161280
+packings 14 classes 2 labelled 28800
+packings 15 classes 1 labelled 3840
+packings 16 classes 1 labelled 240
+counted extensions 606 evaluated 606 survived 0
+holes 0 count 1
+holes 1 count 0
+holes 2 count 0
+holes 3 count 0
+holes 4 count 0
+holes 5 count 0
+holes 6 count 32
+holes 7 count 0
+holes 8 count 101
+holes 9 count 0
+holes 10 count 472
+packings 1 classes 1 labelled 128
+packings 2 classes 3 labelled 6336
+packings 3 classes 4 labelled 156800
+packings 4 classes 14 labelled 2104480
+packings 5 classes 21 labelled 15644160
+packings 6 classes 53 labelled 63672000
+packings 7 classes 69 labelled 136970880
+packings 8 classes 95 labelled 147748560
+packings 9 classes 54 labelled 76396800
+packings 10 classes 33 labelled 21087360
+packings 11 classes 13 labelled 4273920
+packings 12 classes 9 labelled 840000
+packings 13 classes 3 labelled 161280
+packings 14 classes 2 labelled 28800
+packings 15 classes 1 labelled 3840
+packings 16 classes 1 labelled 240
+counted extensions 111621 evaluated 111621 survived 0
+holes 0 count 113
+holes 1 count 0
+holes 2 count 0
+holes 3 count 0
+holes 4 count 275
+holes 5 count 216
+holes 6 count 2978
+holes 7 count 566
+holes 8 count 10944
+holes 9 count 10110
+holes 10 count 86419
+PASS independent eight-, nine- and ten-isolate exclusion
+PASS all exceptional donors coincide with the verified cover census; full-code stabilizers 384 and 16.
+PASS complete classification: optimum 40, two isometry classes, 672000 labelled codes.

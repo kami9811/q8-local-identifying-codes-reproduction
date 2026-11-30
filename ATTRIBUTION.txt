@@ -1,0 +1,3 @@
+The supplied q8/Duong-Q8-40.json and q8/prior/Duong-Q8-40.json selections reproduce the numeric 40-word witness of Steven Minh Phat Duong, “A Share-Deficit Bound and a 40-Word Local Identifying Code in the 8-Cube,” version 1.0-draft, 2026. Source https://doi.org/10.5281/zenodo.24335625, q8_k40.txt. The project converted the published 8-bit strings to their integer values and sorted them. The source is licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. The source author is credited for that construction.
+
+This bundle includes the research code and data accompanying Yuta Kawakami's manuscript. The independently supplied SAT backends and Python dependencies are installed by the reader and are not redistributed in this bundle.

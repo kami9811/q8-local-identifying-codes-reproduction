@@ -1,0 +1,9 @@
+Supplement v1.0.0 — The Minimum Size and Classification of Local Identifying Codes in the Binary Eight-Cube
+
+The q8/ directory reproduces the archived evidence tree. Its original ZIP has SHA-256 2adcfd858c1c45536dcb0a9025de3ddfdf2aaaf444574367dd1c34a00e9a2de4. File hashes for this directory are embedded in q8/SHA256SUMS. Unzip, change into q8, and run python3 replay_all.py with Python 3.10+, C++17, and python-sat. See q8/README.md.
+
+The separate independent.py and word-audit.cpp in the root test the two representatives and their stabilizers directly on all 8! coordinate permutations and all possible anchor images. To run, cd to the root of the extracted bundle and run python3 independent.py.
+
+The file replay-output.txt records the proof driver's output on 30 November 2026. The checks are cumulative. The positive tests alone verify existence and the two orbit sizes, not the nonexistence and uniqueness claims. The process took 474.01 s on arm64 macOS 27.0.1 with CPython 3.12.14, Apple clang 21.0.0, and python-sat 1.9.dev25. Historical intermediate notes in q8/prior/ record stages of the investigation. The complete proof is specified by the article, q8/CLASSIFICATION.md, and q8/replay_all.py.
+
+See ATTRIBUTION.txt for the origin and licence of the Duong witness.
